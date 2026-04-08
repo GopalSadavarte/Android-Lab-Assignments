@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    tools:context=".set_a.question_2.IntentPassing"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/setAQ2Heading1"
+        android:textSize="40sp"
+        android:layout_marginHorizontal="30sp"
+        android:layout_marginTop="30sp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/textEnterLabel"
+        android:textSize="30sp"
+        android:layout_marginHorizontal="30sp"
+        android:layout_marginTop="40sp"
+        />
+    <EditText
+        android:id="@+id/textField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="30sp"
+        android:autofillHints="@string/hintForEnterText"
+        android:textSize="20sp"
+        android:hint="@string/hintForEnterText"
+        android:inputType="text"
+        />
+
+    <Button
+        android:id="@+id/sendBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/sendBtnText"
+        android:textSize="20sp"
+        android:layout_marginHorizontal="30sp"
+        />
+</LinearLayout>

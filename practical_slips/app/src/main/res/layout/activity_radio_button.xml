@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="@string/radioButtonDemoHeadingText"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginHorizontal="30dp"
+        android:background="@color/purple"
+        android:textColor="@color/white"
+        android:layout_marginTop="30dp"
+        android:id="@+id/heading"
+        />
+
+    <RadioGroup
+        android:id="@+id/firstGroup"
+        app:layout_constraintTop_toBottomOf="@+id/heading"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/maleText"
+            android:id="@+id/maleBtn"
+            android:textSize="30sp"
+            android:textColor="@color/red"
+            android:checked="true"
+            />
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/femaleBtn"
+            android:text="@string/femaleText"
+            android:textSize="30sp"
+            android:textColor="@color/red"
+            android:layout_marginTop="30dp"
+            />
+    </RadioGroup>
+    <RadioGroup
+        android:id="@+id/secondGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/heading"
+        app:layout_constraintStart_toEndOf="@+id/firstGroup"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="30dp"
+        >
+
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/yesText"
+            android:textSize="30sp"
+            android:textColor="@color/red"
+            android:id="@+id/yesBtn"
+            android:checked="true"
+            />
+
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/red"
+            android:textSize="30sp"
+            android:text="@string/noBtn"
+            android:id="@+id/noBtn"
+            android:layout_marginTop="30dp"
+            />
+    </RadioGroup>
+
+   <View
+       android:layout_width="match_parent"
+       android:layout_height="1dp"
+       android:background="@color/black"
+       app:layout_constraintTop_toBottomOf="@+id/secondGroup"
+       android:layout_marginTop="30dp"
+       android:id="@+id/hr"
+       />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/showOutputView"
+        app:layout_constraintTop_toBottomOf="@+id/hr"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="30dp"
+        android:text="@string/demo"
+        android:textSize="30sp"
+        android:padding="5dp"
+        android:textColor="@color/red"
+        />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/backToMainBtnText"
+        app:layout_constraintTop_toBottomOf="@+id/showOutputView"
+        android:backgroundTint="@color/purple"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="30dp"
+        android:textSize="25sp"
+        android:id="@+id/backToMainBtn"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

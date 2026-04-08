@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">bmi</string>
+    <string name="bmi_calculator">BMI Calculator</string>
+    <string name="enterHeightFeetHint">Enter Feet</string>
+    <string name="enterHeightInchHint">Enter Inches</string>
+    <string name="enterWeightKGHint">Enter weight in KG</string>
+    <string name="btnText">Calculate</string>
+</resources>

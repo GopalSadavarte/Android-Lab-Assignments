@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/bmi_calculator"
+        android:textSize="40sp"
+        android:fontFamily="monospace"
+        android:paddingHorizontal="30sp"
+        android:textColor="@color/white"
+        android:background="@drawable/border_radius_with_purple_bg"
+    />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/editHeightFit"
+        android:importantForAutofill="no"
+        android:inputType="number"
+        android:textSize="25sp"
+        android:hint="@string/enterHeightFeetHint"
+        android:layout_marginHorizontal="20sp"
+        android:layout_marginTop="30sp"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/editHeightInch"
+        android:importantForAutofill="no"
+        android:inputType="number"
+        android:textSize="25sp"
+        android:hint="@string/enterHeightInchHint"
+        android:layout_marginHorizontal="20sp"
+        android:layout_marginTop="30sp"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/editWeight"
+        android:importantForAutofill="no"
+        android:inputType="number"
+        android:textSize="25sp"
+        android:hint="@string/enterWeightKGHint"
+        android:layout_marginHorizontal="20sp"
+        android:layout_marginTop="30sp"
+        />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btnText"
+        android:id="@+id/calculateBtn"
+        android:layout_marginTop="20sp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/resultTextView"
+        android:textSize="25sp"
+        android:layout_marginTop="20sp"
+        />
+</LinearLayout>

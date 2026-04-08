@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:id="@+id/heading"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginTop="50dp"
+        android:text="@string/change_color_heading"
+        android:textSize="30sp"
+        android:textAlignment="center"
+        android:background="@color/purple"
+        android:textColor="@color/white"
+        android:paddingVertical="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/displayText"
+        app:layout_constraintTop_toBottomOf="@+id/heading"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="30dp"
+        android:layout_marginTop="50dp"
+        android:text="@string/collegeName"
+        android:textAlignment="center"
+        android:textSize="25sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <LinearLayout
+        android:id="@+id/firstBtnRow"
+        style="?android:attr/buttonBarStyle"
+        app:layout_constraintTop_toBottomOf="@+id/displayText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="30dp"
+        android:orientation="horizontal"
+        android:textAlignment="center"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/redBtn"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_marginStart="10dp"
+            android:textSize="20sp"
+            android:text="@string/redBtnText"
+            android:backgroundTint="@color/purple"
+            android:textColor="@color/white"
+            android:paddingHorizontal="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/greenBtn"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_marginStart="10dp"
+            android:textSize="20sp"
+            android:text="@string/greenBtnText"
+            android:backgroundTint="@color/purple"
+            android:textColor="@color/white"
+            android:paddingHorizontal="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/blueBtn"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_marginStart="10dp"
+            android:textSize="20sp"
+            android:text="@string/blueBtnText"
+            android:backgroundTint="@color/purple"
+            android:textColor="@color/white"
+            android:paddingHorizontal="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+    <LinearLayout
+        style="?android:attr/buttonBarStyle"
+        app:layout_constraintTop_toBottomOf="@+id/firstBtnRow"
+        android:layout_marginTop="30dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/yellowBtn"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_marginStart="10dp"
+            android:textSize="20sp"
+            android:text="@string/yellowBtnText"
+            android:backgroundTint="@color/purple"
+            android:textColor="@color/white"
+            android:paddingHorizontal="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/purpleBtn"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_marginStart="10dp"
+            android:textSize="20sp"
+            android:text="@string/purpleBtnText"
+            android:backgroundTint="@color/purple"
+            android:textColor="@color/white"
+            android:paddingHorizontal="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            />
+
+        <Button
+            android:id="@+id/exitBtn"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_marginStart="10dp"
+            android:textSize="20sp"
+            android:text="@string/backText"
+            android:backgroundTint="@color/red"
+            android:textColor="@color/white"
+            android:paddingHorizontal="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

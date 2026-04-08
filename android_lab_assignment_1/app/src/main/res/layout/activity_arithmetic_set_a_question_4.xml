@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/main_heading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="5dp"
+        android:background="@color/purple"
+        android:paddingHorizontal="40dp"
+        android:paddingVertical="20dp"
+        android:text="@string/arithmetic_heading"
+        android:textColor="@color/white"
+        android:textSize="30sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/sub_heading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:paddingHorizontal="20dp"
+        android:text="@string/arithmetic_heading"
+        android:textColor="@color/red"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/main_heading"
+        app:layout_constraintStart_toStartOf="@+id/main_heading"
+        app:layout_constraintTop_toBottomOf="@+id/main_heading" />
+
+    <EditText
+        android:id="@+id/firstNumber"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="25dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="25dp"
+        android:hint="@string/arithmetic_enter_first_number"
+        android:paddingHorizontal="5dp"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/sub_heading" />
+
+    <EditText
+        android:id="@+id/secondNumber"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="25dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="25dp"
+        android:hint="@string/arithmetic_enter_second_number"
+        android:paddingHorizontal="5dp"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/firstNumber" />
+
+    <TextView
+        android:id="@+id/resultView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/secondNumber"
+        android:layout_marginHorizontal="25dp"
+        android:layout_marginTop="40dp"
+        android:textSize="30sp" />
+
+    <Button
+        android:id="@+id/additionBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/resultView"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginHorizontal="30dp"
+        android:backgroundTint="@color/purple"
+        android:textColor="@color/white"
+        android:text="@string/arithmetic_addition_text"
+        android:paddingHorizontal="45dp"
+        android:layout_marginTop="20dp"
+        />
+
+    <Button
+        android:id="@+id/subtractBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/resultView"
+        app:layout_constraintStart_toEndOf="@id/additionBtn"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/purple"
+        android:paddingHorizontal="40dp"
+        android:textColor="@color/white"
+        android:text="@string/arithmetic_subtract_text"
+        android:layout_marginHorizontal="20dp"
+        />
+
+    <Button
+        android:id="@+id/multiplyBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/additionBtn"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginHorizontal="30dp"
+        android:paddingHorizontal="30dp"
+        android:backgroundTint="@color/purple"
+        android:layout_marginTop="20dp"
+        android:text="@string/arithmetic_multiply_text"
+        />
+
+
+    <Button
+        android:id="@+id/divideBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/purple"
+        android:paddingHorizontal="50dp"
+        android:text="@string/arithmetic_divide_text"
+        app:layout_constraintStart_toEndOf="@+id/multiplyBtn"
+        app:layout_constraintTop_toBottomOf="@+id/subtractBtn" />
+
+    <Button
+        android:id="@+id/backToMain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@+id/multiplyBtn"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginHorizontal="35dp"
+        android:layout_marginTop="25dp"
+        android:backgroundTint="@color/purple"
+        android:text="@string/back"
+        android:paddingHorizontal="30dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+</androidx.constraintlayout.widget.ConstraintLayout>

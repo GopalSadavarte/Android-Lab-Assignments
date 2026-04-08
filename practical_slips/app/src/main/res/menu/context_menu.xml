@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/home_menu"
+        android:title="@string/home_menu">
+        Home
+    </item>
+    <item
+        android:id="@+id/about_menu"
+        android:title="@string/about_menu">
+        About
+    </item>
+    <item
+        android:id="@+id/contact_menu"
+        android:title="@string/contact_menu">
+        Contact
+    </item>
+    <item
+        android:id="@+id/service_menu"
+        android:title="@string/service_menu">
+        Service
+    </item>
+    <item
+        android:id="@+id/policy_menu"
+        android:title="@string/policy_menu">
+        Policy
+    </item>
+    <item
+        android:id="@+id/subject_menu"
+        android:title="@string/subject_menu">
+        Subjects
+    </item>
+</menu>

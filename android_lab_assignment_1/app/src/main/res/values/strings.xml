@@ -1,0 +1,55 @@
+<resources>
+
+    <string name="app_name">Lab Assignment 1</string>
+    <string name="main_heading">Select Below Item</string>
+    <string name="select_item">Select Main Item :</string>
+    <string name="select_sub_item">Select Sub item :</string>
+    <string name="btn_text">Navigate</string>
+    <string name="back">Back To Home</string>
+    <string name="textEnterLabel">Enter Some Text :</string>
+    <string name="hintForEnterText">Enter Text..</string>
+    <string name="sendBtnText">Send</string>
+    <string name="setAQ2Heading1">Intent Passing</string>
+    <string name="setAQ2Heading2">Received Intent Text</string>
+    <string name="previous">Back</string>
+    <string name="factorialHeading">Factorial</string>
+    <string name="factorialHeading2">Factorial Result</string>
+    <string name="labelHeadingFactorial">Enter a number :</string>
+    <string name="hintForEnterNumber">Enter number :</string>
+    <string name="calculateBtnText">Calculate</string>
+    <string name="labelForFactorialNumber">Your Number :</string>
+    <string name="labelForResult">Result:</string>
+    <string name="arithmetic_heading">Arithmetic Operation</string>
+    <string name="arithmetic_enter_first_number">Enter First No.</string>
+    <string name="arithmetic_enter_second_number">Enter Second No.</string>
+    <string name="arithmetic_addition_text">Addition</string>
+    <string name="arithmetic_subtract_text">Subtraction</string>
+    <string name="arithmetic_multiply_text">Multiplication</string>
+    <string name="arithmetic_divide_text">Division</string>
+    <string name="Exit">Exit</string>
+
+    <string-array name="drop_down_menus">
+        <item>Set A</item>
+        <item>Set B</item>
+        <item>Set C</item>
+    </string-array>
+
+    <string-array name="set_a_menus">
+        <item>Q1 - Activity Lifecycle</item>
+        <item>Q2 - Intent Passing</item>
+        <item>Q3 - Factorial(Intent)</item>
+        <item>Q4 - Arithmetic Operations</item>
+    </string-array>
+
+    <string-array name="set_b_menus">
+        <item>Q1 - Get from form and display in table</item>
+        <item>Q2 - Login page</item>
+        <item>Q3 - Vertical Scroll View</item>
+    </string-array>
+
+    <string-array name="set_c_menus">
+        <item>Q1 - Calculator</item>
+        <item>Q2 - Currency Convertor</item>
+    </string-array>
+
+</resources>

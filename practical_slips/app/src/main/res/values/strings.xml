@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">practical_slips</string>
+    <string name="practical_slips">Practical Slips</string>
+    <string name="select_main_data">Select Main Set</string>
+    <string name="select_sub_data">Select Sub Set</string>
+    <string name="go_now">Go Now</string>
+    <string name="backToMainBtnText">Back To Main</string>
+    <string name="displayBtnText">Display</string>
+    <string name="endText">End</string>
+    <string name="showDialogText">Show Dialog</string>
+    <string name="displayDateText">Selected Date :</string>
+    <string name="collegeName">C.D.Jain College of Commerce</string>
+    <string name="change_color_heading">Change Color</string>
+    <string name="redBtnText">Red</string>
+    <string name="greenBtnText">Green</string>
+    <string name="blueBtnText">Blue</string>
+    <string name="yellowBtnText">Yellow</string>
+    <string name="purpleBtnText">Purple</string>
+    <string name="backText">Back</string>
+    <string name="factorialHeadingText">Factorial</string>
+    <string name="inputFieldHintText">Enter Number here…</string>
+    <string name="findBtnText">Find</string>
+    <string name="arithmeticHeading">ArithmeticOperations</string>
+    <string name="subHeading">Arithmetic Operations</string>
+    <string name="additionText">Addition</string>
+    <string name="subtractText">Subtract</string>
+    <string name="multiplyText">Multiplication</string>
+    <string name="divisionText">Division</string>
+    <string name="intentHeading">Get Message</string>
+    <string name="enterTextHint">Enter some message here…</string>
+    <string name="sendText">Send</string>
+    <string name="showTextHeading">Display Message</string>
+    <string name="maleText">Male</string>
+    <string name="radioButtonDemoHeadingText">Radio Button Demo</string>
+    <string name="femaleText">Female</string>
+    <string name="yesText">Yes</string>
+    <string name="noBtn">No</string>
+    <string name="demo">Male  :true\nFemale :false\nYes :true\nno  :false</string>
+    <string name="listViewHeading">List View Demo</string>
+    <string name="selectItemText">Select Any Item :</string>
+    <string name="verticalScrollViewHeading">Vertical Scroll View</string>
+    <string name="button_1">Button 1</string>
+    <string name="button_2">Button 2</string>
+    <string name="timePickerDemoHeading">Time Picker Demo</string>
+    <string name="timePickerOutputFieldTextHint">Select time get preview..</string>
+    <string name="ImageSwitcherHeading">Image Switcher</string>
+    <string name="nextBtnText">Next</string>
+    <string name="prevBtnText">Prev</string>
+    <string name="home_menu">home</string>
+    <string name="about_menu">About</string>
+    <string name="contact_menu">Contact</string>
+    <string name="service_menu">Service</string>
+    <string name="policy_menu">Policy</string>
+    <string name="subject_menu">Subjects</string>
+    <string name="contextMenuHeadingText">Context Menu Demo</string>
+    <string name="mergeListHeadingText">Merge Two List</string>
+    <string name="list1">List 1</string>
+    <string name="list2">List 2</string>
+    <string name="list3">List 3</string>
+    <string name="firstListHint">enter list element separated by ,</string>
+    <string name="result">resulted list</string>
+    <string name="mergeBtnText">Merge</string>
+    <string name="calculatorHeadingText">Calculator</string>
+    <string name="_0">0</string>
+    <string name="_1">1</string>
+    <string name="footerText">Develop By Gopal</string>
+    <string name="_ac">AC</string>
+    <string name="_plusDivide">+/</string>
+    <string name="_divide">/</string>
+    <string name="_multiply">*</string>
+    <string name="_7">7</string>
+    <string name="_8">8</string>
+    <string name="_9">9</string>
+    <string name="_minus">-</string>
+    <string name="_4">4</string>
+    <string name="_5">5</string>
+    <string name="_6">6</string>
+    <string name="_plus">+</string>
+    <string name="_2">2</string>
+    <string name="_3">3</string>
+    <string name="_modulas">%</string>
+    <string name="_dot">.</string>
+    <string name="_equal">=</string>
+    <string name="multiplication_heading_text">Multiplication Table</string>
+    <string name="enterNumberLabelText">Enter Number :</string>
+    <string name="calculateBtnText">Calculate</string>
+    <string name="gridViewDemoText">Grid View Demo</string>
+    <string-array name="main_menus">
+        <item>Slip 1</item>
+        <item>Slip 2</item>
+        <item>Slip 3</item>
+        <item>Slip 4</item>
+        <item>Slip 5</item>
+        <item>Slip 6</item>
+        <item>Slip 7</item>
+        <item>Slip 8</item>
+        <item>Slip 9</item>
+        <item>Slip 10</item>
+    </string-array>
+    <string-array name="sub_menus_slip1">
+        <item>Q1 Activity Life Cycle</item>
+        <item>Q2 Date picker and date pricker dialog</item>
+    </string-array>
+    <string-array name="sub_menus_slip2">
+        <item>Q1 Change the text color</item>
+        <item>Q2 Factorial of a number</item>
+    </string-array>
+    <string-array name="sub_menus_slip3">
+        <item>Q1 Arithmetic Operations</item>
+        <item>Q2 send message with intent</item>
+    </string-array>
+    <string-array name="sub_menus_slip4">
+        <item>Q1 Demonstrate Radio Buttons</item>
+        <item>Q2 Demonstrate List View</item>
+    </string-array>
+    <string-array name="sub_menus_slip5">
+        <item>Q1 Demonstrate Vertical Scroll View</item>
+        <item>Q2 Demonstrate Time Picker</item>
+    </string-array>
+    <string-array name="sub_menus_slip6">
+        <item>Q1 Image Switcher</item>
+        <item>Q2 Demonstrate Context Menu</item>
+    </string-array>
+    <string-array name="sub_menus_slip7">
+        <item>Q1 Merge Two List</item>
+        <item>Q2 Calculator</item>
+    </string-array>
+    <string-array name="sub_menus_slip8">
+        <item>Q1 Custom List View</item>
+    </string-array>
+    <string-array name="sub_menus_slip9">
+        <item>Q1 Multiplication Table</item>
+        <item>Q2 Layout using spinner</item>
+    </string-array>
+    <string-array name="sub_menus_slip10">
+        <item>Q1 Greet User</item>
+        <item>Q2 Grid view demo</item>
+    </string-array>
+</resources>

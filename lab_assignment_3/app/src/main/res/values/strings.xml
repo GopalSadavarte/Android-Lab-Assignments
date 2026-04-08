@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Android-4</string>
+    <string name="heading">Lab Assignment 4</string>
+    <string name="mainGroup">Select Main Group :</string>
+    <string name="subGroup">Select Sub Group :</string>
+    <string name="navigate">Go Now</string>
+    <string name="text_alert_dialog">Alert Dialog Demonstration</string>
+    <string name="alertDialogBtnText">view alert</string>
+    <string name="confirmDialogText">view confirm</string>
+    <string name="goToMainText">Back</string>
+    <string name="customAlertText">This is custom alert demo!!</string>
+    <string name="imageDescription">This is icon image for custom text view</string>
+    <string name="okText">Ok</string>
+    <string name="customAlertDisplayBtnText">View Custom Alert</string>
+    <string name="customAlertHeading">Custom Alert Demonstration</string>
+
+    <string-array name="main_menu">
+        <item>Set A</item>
+        <item>Set B</item>
+        <item>Set C</item>
+    </string-array>
+    <string-array name="set_a">
+        <item>Q1 - Demonstrate Alert Dialog</item>
+        <item>Q2 - Merge two list/array</item>
+        <item>Q3 - Demonstrate Custom Alert Dialog</item>
+        <item>Q4 - Factorial of a number</item>
+    </string-array>
+    <string-array name="set_b">
+        <item>Q1 - Custom Dialog with list of friends name</item>
+        <item>Q2 - DatePicker and DatePickerDialog</item>
+        <item>Q3 - TimePicker and TimePickerDialog</item>
+    </string-array>
+    <string-array name="set_c">
+        <item>Q1 - Age Calculator</item>
+    </string-array>
+</resources>
